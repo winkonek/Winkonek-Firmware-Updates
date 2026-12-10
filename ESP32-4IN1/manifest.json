@@ -1,0 +1,12 @@
+{
+  "product": "Winkonek ESP32 4-in-1",
+  "board": "ESP32-WROOM-32",
+  "channel": "stable",
+  "update_available": false,
+  "latest_version": null,
+  "firmware_url": "",
+  "sha256": "",
+  "signature": "",
+  "mandatory": false,
+  "release_notes": "Online update system under development."
+}
